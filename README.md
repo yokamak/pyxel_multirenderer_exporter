@@ -9,14 +9,14 @@ Pyxel 製のワイヤーフレーム 3D ビューアでカメラをマウス操�
 - `N` キー → **3Delight (NSI)** `.nsi`
 - `M` キー → **mental ray standalone** `.mi`（mia_physicalsun / mia_physicalsky による daylight + 露出制御）
 
-
+![screenshot placeholder](docs/screenshot2026-07-03.png)
 
 
 DCC ツール（Maya / Blender 等）を使わず、シーン記述を**テキストとして直接読める**形で
 出力するため、レンダラー内部の仕組みを学ぶ教材として使えます。管理者権限のない
 教室 PC でも、ポータブル Python 環境があれば動作します。
 
-![export_nsi5.jpg](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/4243812/a099c402-284d-4b4f-a254-655a304de5c1.jpeg)
+![export_nsi5.jpg](docs/export_nsi5.jpg)
 
 
 
@@ -69,20 +69,19 @@ python pyxel_multirenderer_exporter.py
 java -jar sunflow.jar export.sc
 ```
 
-![test01.png](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/4243812/700e0d59-8955-45ad-8af1-6a21f38f1f74.png)
+![test01.png](docs/test01.png)
 
 ```
 # 3Delight
 renderdl export.nsi
 ```
-![export_nsi6.jpg](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/4243812/bf22a653-64fc-4a11-a64e-81009cc88997.jpeg)
+![export_nsi6.jpg](docs/export_nsi6.jpg)
 
 ```
 # mental ray standalone
 ray export.mi
 ```
-![mi_out.jpg](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/4243812/6362e488-facc-4afb-8241-4bea911c9d6a.jpeg)
-
+![mi_out.jpg](docs/mi_out.jpg)
 
 構図を変えてはエクスポート → レンダリング、を繰り返すことで、
 カメラワークとレンダリング結果の関係を体感的に学べます。
@@ -121,6 +120,4 @@ MIT License
 
 教育目的での利用・改変・再配布を歓迎します。レガシーレンダラーの活用や
 レンダリングパイプライン自作のヒントになれば幸いです。
-
-## 後ほどgithubで公開
 
