@@ -9,7 +9,7 @@ Pyxel 製のワイヤーフレーム 3D ビューアでカメラをマウス操�
 - `N` キー → **3Delight (NSI)** `.nsi`
 - `M` キー → **mental ray standalone** `.mi`（mia_physicalsun / mia_physicalsky による daylight + 露出制御）
 
-![screenshot placeholder](docs/screenshot2026-07-03.png)
+![viewer screenshot](docs/screenshot2026-07-03.png)
 
 
 DCC ツール（Maya / Blender 等）を使わず、シーン記述を**テキストとして直接読める**形で
